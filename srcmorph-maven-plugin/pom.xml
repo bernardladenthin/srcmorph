@@ -41,7 +41,7 @@ SPDX-License-Identifier: Apache-2.0
         <maven.compiler.testRelease>21</maven.compiler.testRelease>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.plugin.tools.version>3.16.0</maven.plugin.tools.version>
-        <maven.version>3.10.2</maven.version>
+        <maven.version>3.10.3</maven.version>
         <!-- net.ladenthin:llama is now a dependency of the srcmorph core module (only the
              provider package touches it); this module no longer declares it directly. The
              gpu-cuda / gpu-vulkan profiles that add a GPU natives jar live on srcmorph/pom.xml,
@@ -86,7 +86,7 @@ SPDX-License-Identifier: Apache-2.0
         <!-- checker.version also drives the org.checkerframework:checker annotation-processor
              artifact below; the checker-qual dependency version itself is managed by the
              parent's <dependencyManagement> (see comment above <dependencies>). -->
-        <checker.version>4.4.0</checker.version>
+        <checker.version>4.5.0</checker.version>
         <!-- jqwik / Lincheck are no longer dependencies of this module (both moved to srcmorph
              with the config package's tests); see srcmorph/pom.xml for the jqwik "DO NOT UPGRADE
              past 1.9.3" policy note (CLAUDE.md "jqwik prompt-injection in test output"). -->
@@ -274,7 +274,7 @@ SPDX-License-Identifier: Apache-2.0
                 <plugin>
                     <groupId>io.github.git-commit-id</groupId>
                     <artifactId>git-commit-id-maven-plugin</artifactId>
-                    <version>10.0.1</version>
+                    <version>10.0.2</version>
                 </plugin>
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
@@ -355,7 +355,7 @@ SPDX-License-Identifier: Apache-2.0
                 <plugin>
                     <groupId>org.codehaus.mojo</groupId>
                     <artifactId>exec-maven-plugin</artifactId>
-                    <version>3.7.0</version>
+                    <version>3.8.0</version>
                 </plugin>
                 <plugin>
                     <groupId>org.jacoco</groupId>
