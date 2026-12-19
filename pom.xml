@@ -78,7 +78,7 @@ SPDX-License-Identifier: Apache-2.0
             parent POM, so the version used by both jackson dependencyManagement entries must live
             at this level. srcmorph-cli/pom.xml does not redeclare it.
         -->
-        <jackson.version>2.23.0</jackson.version>
+        <jackson.version>2.23.1</jackson.version>
     </properties>
 
     <!--
@@ -257,7 +257,7 @@ SPDX-License-Identifier: Apache-2.0
                 <plugin>
                     <groupId>org.pitest</groupId>
                     <artifactId>pitest-maven</artifactId>
-                    <version>1.30.2</version>
+                    <version>1.31.0</version>
                 </plugin>
             </plugins>
         </pluginManagement>
