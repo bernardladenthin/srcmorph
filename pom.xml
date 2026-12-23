@@ -146,7 +146,7 @@ SPDX-License-Identifier: Apache-2.0
             <dependency>
                 <groupId>ch.qos.logback</groupId>
                 <artifactId>logback-classic</artifactId>
-                <version>1.6.8</version>
+                <version>1.6.10</version>
             </dependency>
             <!--
                 JSON/YAML binding for srcmorph-cli's CConfiguration. Both artifacts are pinned to the
@@ -257,7 +257,7 @@ SPDX-License-Identifier: Apache-2.0
                 <plugin>
                     <groupId>org.pitest</groupId>
                     <artifactId>pitest-maven</artifactId>
-                    <version>1.31.0</version>
+                    <version>1.31.1</version>
                 </plugin>
             </plugins>
         </pluginManagement>
