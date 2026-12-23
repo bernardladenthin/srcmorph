@@ -497,7 +497,7 @@ CLI's and the plugin's are not aggregated).
 | `ch.qos.logback:logback-classic` | 1.6.10 (converged in the parent) | `srcmorph` (**test scope only** — `ListAppender` capture) |
 | `com.fasterxml.jackson.core:jackson-databind` | pinned in parent | `srcmorph` (`SrcMorphConfigurationFileLoader`, JSON), `srcmorph-cli` |
 | `com.fasterxml.jackson.dataformat:jackson-dataformat-yaml` | pinned in parent | `srcmorph` (`SrcMorphConfigurationFileLoader`, YAML), `srcmorph-cli` |
-| `org.apache.maven:maven-plugin-api` | 3.10.2 | `srcmorph-maven-plugin` (provided); the descriptor states Maven 3.6.3 regardless |
+| `org.apache.maven:maven-plugin-api` | 3.10.3 | `srcmorph-maven-plugin` (provided); the descriptor states Maven 3.6.3 regardless |
 | `org.apache.maven.plugin-tools:maven-plugin-annotations` | 3.16.0 | `srcmorph-maven-plugin` (provided) |
 
 Test-only (every module): `org.junit.jupiter:junit-jupiter`, `org.hamcrest:hamcrest`,
@@ -571,7 +571,7 @@ and both are easy to undo by accident:
   javac's symbol table, i.e. the *compile classpath*, so a 3.x checker-qual under the 4.x processor
   fails every build with `Could not load type:
   org.checkerframework.framework.qual.DoesNotUnrefineReceiver`. Processor and qualifiers must share a
-  major version. `provided` satisfies both: 4.3.1 where the checker needs it, and excluded from
+  major version. `provided` satisfies both: the checker's version where the checker needs it, and excluded from
   consumers' graph **and** from any `jar-with-dependencies` built from it (that descriptor takes
   scope `runtime`).
   `<optional>true</optional>` alone would not have been enough — that descriptor filters on scope

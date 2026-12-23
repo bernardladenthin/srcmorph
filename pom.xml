@@ -193,7 +193,7 @@ SPDX-License-Identifier: Apache-2.0
                 org.checkerframework.framework.qual.DoesNotUnrefineReceiver". Processor and
                 qualifiers must share a major version.
 
-                Scope `provided` satisfies both constraints at once: 4.3.0 on the compile classpath
+                Scope `provided` satisfies both constraints at once: 4.x on the compile classpath
                 where the checker needs it, and excluded from consumers' transitive graph AND from
                 any jar-with-dependencies built from it (that descriptor takes scope runtime), so no checker-qual class of
                 any version reaches a consumer's JVM. <optional>true</optional> alone would not have
