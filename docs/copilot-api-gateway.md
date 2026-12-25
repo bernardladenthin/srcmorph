@@ -78,7 +78,7 @@ aiDefinitions:
   - key: copilot
     provider: openai-compatible
     baseUrl: "http://127.0.0.1:3030/v1"
-    remoteModel: claude-haiku-4.5
+    remoteModel: claude-haiku-5.5
     apiKeyEnv: COPILOT_GATEWAY_API_KEY
     stream: true
     requestsPerMinute: 25
