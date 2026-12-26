@@ -378,6 +378,8 @@ The entries below hold the details; what a 1.4.0 user changes:
   search scores from `scores/` (Pearson and Spearman, the card's 32 runs by default).
 
 ### Changed
+- **maven-enforcer-plugin 3.8.0 (from 3.7.0)**, in step with the sibling repositories. It needs Maven 3.9.0, which the
+  build requires already.
 - **logback-classic 1.6.10 (test scope), pitest-maven 1.31.1, maven-source-plugin 3.5.0,
   git-commit-id-maven-plugin 10.1.1 and `codecov/codecov-action` v7.2.0**, in step with the sibling repositories.
 - **logback-classic 1.6.8 (test scope), spotless-maven-plugin 3.12.0, maven-plugin-api 3.10.2
